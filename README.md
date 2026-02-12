@@ -1,4 +1,4 @@
-📌 Campus Lost and Found Portal
+📌 CampusTrack Lost and Found Locator
 
 A web-based platform that helps students report and recover lost items within campus. Users can post lost/found items, get match suggestions, and chat securely. Admins can manage content and view analytics.
 
